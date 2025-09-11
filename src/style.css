@@ -1,8 +1,4 @@
-:root {
-  --card-w: 160px;
-  --card-h: 240px;
-  --scale: min(var(--card-w), var(--card-h));
-}
+
 * { box-sizing: border-box; }
 
 body {
@@ -49,7 +45,6 @@ body {
 .value {
   font-weight: 700;
   line-height: 2;
-  font-size: clamp(38px, calc(var(--scale) * 0.25), 85px);
 }
 
 .corner {
@@ -69,13 +64,8 @@ body {
   transform: rotate(180deg); 
   transform-origin: center;
 }
-.corner-value {
-  font-weight: 700;
-  font-size: clamp(8px, calc(var(--scale) * 0.14), 18px);
-}
-.corner-suit {
-  font-size: clamp(8px, calc(var(--scale) * 0.11), 18px);
-}
+.corner-value { font-weight: 700; }
+
 
 .heart, .diamond {
   color: #e60026;
