@@ -1,16 +1,30 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Random Poker Card</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <div class="controls">
+    <button id="drawBtn">Draw A New Card</button>
+    <label>Width: <input id="widthInput" type="number" value="160" min="80" max="600"></label>
+    <label>Height: <input id="heightInput" type="number" value="240" min="120" max="800"></label>
+  </div>
+
   <div id="card" class="card">
-    <div class="corner top" id="top"></div>
+    <div class="corner top" id="topCorner">
+      <span id="topVal"  class="corner-value"></span>
+      <span id="topSuit" class="corner-suit"></span>
+    </div>
+
     <div class="value" id="value"></div>
-    <div class="corner bottom" id="bottom"></div>
+
+    <div class="corner bottom" id="bottomCorner">
+      <span id="bottomVal"  class="corner-value"></span>
+      <span id="bottomSuit" class="corner-suit"></span>
+    </div>
   </div>
 
   <script src="app.js"></script>
